@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://trynilaxai.com/sitemap.xml

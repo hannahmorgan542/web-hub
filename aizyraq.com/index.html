@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lifestyle Guides | Aizyraq</title><meta name="description" content="Discover illustrated guides to everyday rituals, food, music and time outdoors. Save your picks and plan a week with Aizyraq."><link rel="canonical" href="https://aizyraq.com/">
+<link rel="icon" href="favicon.svg"><link rel="stylesheet" href="./_assets/styles.css"><script defer src="./_assets/app.js"></script><script defer src="./_assets/crypto-pay.js"></script>
+</head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header><div class="bar"><a href="./" class="logo"><img src="./_assets/brand-logo.svg" alt="Aizyraq"></a>
+<nav id="nav"><a href="explore.html">Explore</a><a href="./#categories">Categories</a><a href="./#rankings">Rankings</a><a href="./#planner">Planner</a></nav>
+<div class="tools"><a href="about.html">About</a><button class="pill" data-panel="Saved"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3H18V21L12 17 6 21Z"/></svg>Saved <span id="count"></span></button>
+<button class="round" data-panel="Search" aria-label="Search"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/></svg></button>
+<button class="round" id="menu" aria-label="Menu" aria-controls="nav" aria-expanded="false">☰</button></div></div><div role="status" id="notice"></div></header><main id="main"><section id="rankings"><div class="line"><h1>Trending &amp; Popular Guides</h1><a href="explore.html">View all</a></div>
+<div class="filters" id="sort" role="group" aria-label="Guide ranking"></div>
+<div class="rail"><div class="grid" id="rank" aria-live="polite"></div><button id="next" class="round" aria-label="Next five guides">›</button></div></section>
+<section><h2>Now on Aizyraq</h2><button class="banner" data-open="sunset"><span>The Weekend Edit</span>Golden Hour Playlist <i>→</i></button></section>
+<section id="categories"><div class="line"><h2>Popular Guides by Category</h2><a href="explore.html">View all</a></div>
+<div class="filters" id="topics" role="group" aria-label="Topics"></div><div class="grid" id="category" aria-live="polite"></div></section>
+<section><h2>A Day in Three Guides</h2><div class="day">
+<button data-open="tea"><img src="./_assets/tea.svg" alt=""><small>Morning · 10 min</small><strong>Citrus Tea Break</strong>Twist a little lemon zest over your cup and let the kitchen fill with the scent of citrus.</button>
+<button data-open="trail"><img src="./_assets/trail.svg" alt=""><small>Afternoon · 40 min</small><strong>Into the Pines</strong>Follow a familiar path with a new assignment. Find three leaf shapes you could draw from memory.</button>
+<button data-open="notes"><img src="./_assets/notes.svg" alt=""><small>Evening · 10 min</small><strong>A Page Before Bed</strong>Save one scene from today in five sentences, right down to the sound in the background.</button></div></section>
+<section id="planner"><div><h2>Weekly Time Planner</h2><p>How much room do you have for something you enjoy? Choose a few days and a window of time you can keep free on each one.</p>
+<label for="days">Days per week <span id="daysOut"></span></label><input id="days" type="range" min="1" max="7" value="5">
+<label for="minutes">Minutes per day <span id="minsOut"></span></label><input id="minutes" type="range" min="5" max="60" step="5" value="25"></div>
+<div><small>Time for yourself this week</small><output id="total" for="days minutes"></output><svg id="bars" viewBox="0 0 270 120" aria-hidden="true"></svg></div></section>
+<section id="faq"><h2>Frequently Asked Questions</h2>
+<details><summary>How do I choose a first guide?</summary><p>Start with the time you have. If the kettle is already on, try Citrus Tea Break. For a free afternoon, pack a book and pair The Reading Stack with Lakeside Escape.</p></details>
+<details><summary>What does the time on a guide include?</summary><p>Each estimate covers the activity itself, including simple setup. Allow extra time for shopping or travel to the starting point of a walk.</p></details>
+<details><summary>How are Trending and Popular different?</summary><p>Trending highlights our current editorial picks. Popular collects the everyday ideas we keep returning to. Both lists are curated by Aizyraq.</p></details>
+<details><summary>Where do my saved guides go?</summary><p>Use the bookmark on any cover, then open Saved in the header. Your collection lives in this browser. You can remove a guide by selecting its bookmark again.</p></details>
+<details><summary>Can I use the planner without an account?</summary><p>Yes. The planner multiplies your available days by the minutes you set aside. Try a few combinations before adding a time to your own calendar.</p></details></section></main><footer><div class="foot"><div><a href="./" class="logo"><img src="./_assets/brand-logo.svg" alt="Aizyraq"></a><p>© Aizyraq · aizyraq.com</p></div>
+<div><strong>Discover</strong><a href="explore.html">All guides</a><a href="./#categories">Categories</a><a href="./#rankings">Rankings</a></div>
+<div><strong>Your time</strong><a href="./#planner">Weekly planner</a><button data-panel="Saved">Saved guides</button></div>
+<div><strong>Aizyraq</strong><a href="about.html">About us</a><a href="./#faq">FAQ</a><a href="privacy.html">Privacy</a></div></div></footer>
+<dialog id="shelf" aria-labelledby="panelTitle"><button class="close round" aria-label="Close">×</button><h2 id="panelTitle"></h2><input type="search" id="search" placeholder="Search guides and topics" aria-label="Search guides"><div class="grid" id="results" aria-live="polite"></div></dialog>
+<dialog id="detail" aria-label="Guide"><button class="close round" aria-label="Close guide">×</button><div id="story"></div></dialog></body></html>
